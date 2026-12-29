@@ -1,37 +1,32 @@
 # Secure QA Framework
 
-A comprehensive QA automation framework integrating functional testing, security testing, and performance testing into CI/CD pipelines.
+QA automation framework built with Playwright and TypeScript: E2E UI tests, API tests, and the test design behind them. Security and performance testing come next.
 
-## About This Project
+## What's here
 
-This repository documents my journey rebuilding QA skills with a security focus. It will evolve from documentation and test design (Phase 1) through full automation suites with DevSecOps integration (Phase 5).
+- **Test design:** [test strategy](docs/test-strategy.md) and [10 written test cases](docs/test-cases.md) (login, cart, checkout on saucedemo)
+- **E2E tests** (`e2e/`): login, inventory, cart, checkout. Page Object Model, fixtures, auth helper
+- **API tests** (`api/`): users and auth endpoints. Schema validation, error handling, token-auth flows (DummyJSON)
+- 36 tests total
 
-## Current Phase
+## Run it
 
-**Phase 1: QA Fundamentals** (Feb 3-21, 2026)
+```bash
+npm install
+npx playwright install
+npx playwright test
+```
 
 ## Roadmap
 
 | Phase | Focus | Status |
 |-------|-------|--------|
-| 1 | QA Fundamentals | 🔄 In Progress |
-| 2 | Automation (Playwright + API) | ⏳ Not Started |
-| 3 | Security Testing | ⏳ Not Started |
-| 4 | Performance Testing | ⏳ Not Started |
-| 5 | DevSecOps & CI/CD | ⏳ Not Started |
-
-## Tech Stack (Planned)
-
-- **E2E Testing:** Playwright
-- **API Testing:** Playwright API + schema validation
-- **Security Testing:** OWASP ZAP, Burp Suite
-- **Performance Testing:** k6
-- **CI/CD:** GitHub Actions
+| 1 | QA fundamentals: test strategy, test cases | ✅ Done |
+| 2 | Automation: Playwright E2E + API | ✅ Done |
+| 3 | Security testing (OWASP ZAP, Burp Suite) | ⏳ Next |
+| 4 | Performance testing (k6) | ⏳ Planned |
+| 5 | CI/CD (GitHub Actions) | ⏳ Planned |
 
 ## Author
 
-Harout Parseghian
-
----
-
-*Started: February 2026*
+Harout Parseghian · [github.com/haroutp](https://github.com/haroutp)
